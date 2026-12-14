@@ -1,4 +1,12 @@
-# YuukiPS Launcher
+# YuukiPS Launcher (Legacy — React / Tauri)
+
+> [!IMPORTANT]
+> **This project is no longer maintained.**
+> Development has moved to the native (Rust / GPUI) rewrite:
+> **Repository:** https://git.yuuki.me/YuukiTeam/yuukips_launcher_native
+> **Downloads:** https://git.yuuki.me/YuukiTeam/yuukips_launcher_native/releases
+>
+> This repository is kept for historical reference only. No new features, fixes, or releases will be published here. Please use the native launcher above.
 
 A modern game launcher built with React, TypeScript, Tailwind CSS, and Tauri for cross-platform desktop functionality.
 
